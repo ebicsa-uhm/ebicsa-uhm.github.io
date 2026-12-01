@@ -1,6 +1,6 @@
 # Even Better ICS Advising (EBICSA)
+[![ci](https://github.com/ebicsa-uhm/ebicsa/actions/workflows/ci.yml/badge.svg)](https://github.com/ebicsa-uhm/ebicsa/actions/workflows/ci.yml)
 
-> **Project status:** Milestone 2 in progress (due Dec 1, 2026). Links shown below are subject to change!
 
 ## Table of contents
 
