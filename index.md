@@ -280,13 +280,15 @@ Milestone 2 is managed using the [EBICSA GitHub Project Board M2](https://github
 
 The goal of Milestone 3 is to polish EBICSA based on what we learned building Milestone 2. Most of the work focuses on making existing features easier and more consistent to use, rather than adding new pages. Planned improvements include:
 
+* Fully scraping all gen-eds and electives to make the schedule builder's and EBICSA AI's capabilities more useful to real life applications. 
 * A more consistent look and layout across pages, including better spacing, mobile responsiveness, and accessibility.
 * Search that behaves the same everywhere, so that searches like "ics311" and "ICS 311" return the same results in the Course Browser and the Schedule Builder.
-* A profile page where students can view and edit their name, major, and expected graduation term after onboarding.
+* A more consistent look and layout across pages, including better spacing, mobile responsiveness, and accessibility.
+* A more modern and user-friendly profile page where students can view and edit their name, major, and expected graduation term after onboarding.
 * Clearer feedback throughout the app, such as loading states, error messages, and confirmations when saving or deleting.
 * Improvements to the chat assistant's answers and course suggestions.
 
-Milestone 3 is managed using the [EBICSA GitHub Project Board M3](https://github.com/orgs/ebicsa-uhm/projects/<M3-number>).
+Milestone 3 is managed using the [EBICSA GitHub Project Board M3](https://github.com/orgs/ebicsa-uhm/projects/9).
 
 ## Team
 
