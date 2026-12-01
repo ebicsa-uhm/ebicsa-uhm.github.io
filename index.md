@@ -221,6 +221,7 @@ EBICSA uses [Playwright](https://playwright.dev/) for automated end-to-end testi
 * `onboarding.spec.ts` signs up a brand-new user, fills in the Onboarding form, and checks that the profile was saved. It uses a new user every run, because once a profile is complete the Onboarding page sends you back home.
 * `schedule-builder.spec.ts` signs in as john, adds ICS 311, generates a schedule, saves it, and checks that it shows up in My Schedules.
 * `john-pages.spec.ts` checks that john can sign in and open the Courses page from the navbar.
+* `signed-in-pages.spec.ts` signs in as `john@foo.com` and checks that Schedule Builder, My Schedules, Change Password, and Sign Out display.
 
 `tests/auth-utils.ts` provides a `getUserPage` helper that signs in as a user and saves the login, so later tests don't have to sign in again. Each test runs in three browsers (Chromium, Firefox, and WebKit), so the full run is 30 tests.
 
@@ -245,7 +246,7 @@ $ npx playwright test --project=chromium --reporter=list
 If the tests finish successfully, you should see something like this:
 
 ```
-Running 10 tests using 4 workers
+Running 11 tests using 4 workers
 
   ✓   1 [chromium] › tests\public-pages.spec.ts:18:3 › Sign In page displays (6.2s)
   ✓   2 [chromium] › tests\john-pages.spec.ts:4:1 › can authenticate a specific user (13.4s)
@@ -263,7 +264,7 @@ Running 10 tests using 4 workers
 ✓ Restored session for john@foo.com
 ✓ Restored session for john@foo.com
 
-  10 passed (27.9s)
+  11 passed (27.9s)
 ```
 
 If a test fails, you can see a report with screenshots of where it stopped:
