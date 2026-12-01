@@ -347,7 +347,7 @@ Milestone 1 is managed using the [EBICSA GitHub Project Board M1](https://github
 
 The goal of Milestone 2 is to build on the initial mockups by making EBICSA's core advising features work together. This milestone includes database integration, functionality between different parts of the application, and additional quality of life features.
 
-Milestone 2 is managed using the [EBICSA GitHub Project Board M2](https://github.com/orgs/ebicsa-uhm/projects/5).
+Milestone 2 is managed using the [EBICSA GitHub Project Board M2](https://github.com/orgs/ebicsa-uhm/projects/4).
 
 ### Milestone 3: UI Improvements and Quality of Life
 
