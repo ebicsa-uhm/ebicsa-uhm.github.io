@@ -36,52 +36,77 @@ The deployed application is available on [Vercel](https://ebicsa.vercel.app/).
 
 ## User Guide
 
-This section shows the pages planned for EBICSA. The images below are screenshots of the running application as development progresses.
+This guide walks through EBICSA the way a new student would use it, from the first visit to a saved schedule. Each step shows a screenshot from the [deployed app](https://ebicsa.vercel.app/).
 
-### Landing Page
+### Step 1: Visit EBICSA
 
-The landing page is presented to users when they visit the top-level URL to the site. It explains what EBICSA does and provides a place to sign in.
+The home page explains what EBICSA does. Open the **Login** menu at the top right to sign up or sign in.
 
-![](images/landing.png)
-![](images/landing2.png)
+![Landing page](images/landing.png)
+![Landing page, lower section](images/landing2.png)
 
-### Sign In and Sign Up
+### Step 2: Create an account or sign in
 
-Returning students sign in with an existing account. New students can register through the Sign Up page.
+New students register with an email and password. Returning students sign in.
 
-![](images/signin.png)
-![](images/signup.png)
+![Sign up page](images/signup.png)
+![Sign in page](images/signin.png)
 
-### Onboarding
+### Step 3: Set up your profile
 
-After signing up, new students are taken to the Onboarding page, where they enter their name, choose their major (degree pathway), and pick their expected graduation term. EBICSA saves this to their profile so future features can tailor advice to their degree.
+Right after signing up, EBICSA asks for your name, your major (degree pathway), and your expected graduation term.
 
-![](images/onboarding.png)
+![Onboarding page](images/onboarding.png)
 
-### Chat Assistant
+### Step 4: Add the courses you've completed
 
-The chat assistant lets students ask questions about ICS courses, prerequisites, and degree requirements in plain language.
+Click your email at the top right, then **Profile**. Tick the ICS courses you've finished; they're grouped by level. For courses outside ICS, like MATH 241, type the code and click **Add**. Changes save right away, and the chat assistant uses this list to answer questions about you.
 
-![](images/chatwidget.png)
-![](images/chatwidget2.png)
+You can also update your name, major, and graduation term here.
 
-### Course Browser
+![Profile page](images/profile.png)
+![Completed courses checklist](images/profile-courses.png)
 
-The course browser lets students explore ICS courses and see how each one fits into degree requirements.
+### Step 5: Ask the chat assistant
 
-![](images/course-browser-page.png)
+Click the round chat button at the bottom right of any page. Ask questions in plain language, like *"Can I take ICS 311?"* or *"When does ICS 314 meet?"*
 
-### Schedule Builder
+- Answers come from EBICSA's course data and your completed courses, not guesses.
+- Courses in an answer show up as **cards** with credits and prerequisites. A **✓ Taken** badge marks courses you've completed.
+- Click a **suggestion** under an answer to ask it next.
+- Click the expand icon for a larger view.
 
-The schedule builder asks for a target number of credits, a preference for in-person or online classes, and available free times. It then generates possible schedules that fit those constraints.
+The chat is for signed-in students and allows up to 10 messages per minute. Always confirm degree decisions with an ICS advisor.
 
-![](images/schedule.png)
+![Chat assistant, mini view](images/chatwidget.png)
+![Chat assistant, expanded view](images/chatwidget2.png)
 
-### My Schedules
+### Step 6: Browse courses
 
-Signed-in students can save the schedules they like and compare them later.
+Click **Courses** in the navbar (or **Browse Courses** on the home page). Search by course number or title (e.g. `ICS 311, 314`), and filter by degree pathway or section status. Switch between block and table view, and open **Details** for sections, times, and locations.
 
-![](images/my-schedules-page.png)
+![Course browser](images/course-browser-page.png)
+![Course details](images/course-browser-details.png)
+
+### Step 7: Build a schedule
+
+Open **Schedule Builder**. Set your **target credits**, **class format** (in person, online, hybrid, or any), **available days**, and **time window**, then click **Apply preferences**. EBICSA generates schedules that fit. Pick one, name it, and click **Confirm Save**.
+
+![Schedule builder](images/schedule.png)
+![Saving a schedule](images/schedule-saved.png)
+
+### Step 8: Compare and manage your schedules
+
+Open **My Schedules** to see every schedule you've saved. Rename, bookmark, reorder, or delete them, and use **Compare schedules** to see options side by side.
+
+![My Schedules page](images/my-schedules-page.png)
+
+### Change your password
+
+From your Profile, click **Change password**.
+
+![Change password page](images/change-password.png)
+
 
 ## Developer Guide
 
