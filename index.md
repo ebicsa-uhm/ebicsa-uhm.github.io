@@ -214,7 +214,15 @@ ESLint should run without reporting any errors. Development is much easier with 
 
 #### End to End Testing
 
-EBICSA uses [Playwright](https://playwright.dev/) for automated end-to-end testing. The tests are in the `tests/` directory. Each `.spec.ts` file holds the tests for part of the system. `tests/auth-utils.ts` provides a `getUserPage` helper that signs in as a user and saves the login, so later tests don't have to sign in again.
+EBICSA uses [Playwright](https://playwright.dev/) for automated end-to-end testing. The tests are in the `tests/` directory:
+
+* `public-pages.spec.ts` checks that the pages anyone can visit (Landing, Sign In, Sign Up, and Courses) display.
+* `signed-in-pages.spec.ts` signs in as `john@foo.com` and checks that Schedule Builder, My Schedules, and Change Password display.
+* `onboarding.spec.ts` signs up a brand-new user, fills in the Onboarding form, and checks that the profile was saved. It uses a new user every run, because once a profile is complete the Onboarding page sends you back home.
+* `schedule-builder.spec.ts` signs in as john, adds ICS 311, generates a schedule, saves it, and checks that it shows up in My Schedules.
+* `john-pages.spec.ts` checks that john can sign in and open the Courses page from the navbar.
+
+`tests/auth-utils.ts` provides a `getUserPage` helper that signs in as a user and saves the login, so later tests don't have to sign in again. Each test runs in three browsers (Chromium, Firefox, and WebKit), so the full run is 30 tests.
 
 To run the tests in development mode, first start EBICSA in one terminal:
 
@@ -228,7 +236,35 @@ Then, in another terminal, run:
 $ npm run playwright
 ```
 
-<!-- Paste the real output of `npm run playwright` here once all the M2 tests are written. -->
+To see one line per test, and to run only Chromium (faster while writing tests), use:
+
+```
+$ npx playwright test --project=chromium --reporter=list
+```
+
+If the tests finish successfully, you should see something like this:
+
+```
+Running 10 tests using 4 workers
+
+  ✓   1 [chromium] › tests\public-pages.spec.ts:18:3 › Sign In page displays (6.2s)
+  ✓   2 [chromium] › tests\john-pages.spec.ts:4:1 › can authenticate a specific user (13.4s)
+  ✓   3 [chromium] › tests\onboarding.spec.ts:7:1 › new user can sign up and complete onboarding (16.0s)
+  ✓   4 [chromium] › tests\public-pages.spec.ts:18:3 › Landing page displays (6.1s)
+  ✓   5 [chromium] › tests\public-pages.spec.ts:18:3 › Sign Up page displays (5.6s)
+  ✓   6 [chromium] › tests\public-pages.spec.ts:18:3 › Courses page displays (5.5s)
+✓ Restored session for john@foo.com
+  ✓   7 [chromium] › tests\schedule-builder.spec.ts:7:1 › signed-in user can build and save a schedule (12.8s)
+  ✓   8 [chromium] › tests\signed-in-pages.spec.ts:16:3 › Schedule Builder page displays for a signed-in user (7.8s)
+  ✓   9 [chromium] › tests\signed-in-pages.spec.ts:16:3 › My Schedules page displays for a signed-in user (7.5s)
+  ✓  10 [chromium] › tests\signed-in-pages.spec.ts:16:3 › Change Password page displays for a signed-in user (7.0s)
+✓ Restored session for john@foo.com
+✓ Restored session for john@foo.com
+✓ Restored session for john@foo.com
+✓ Restored session for john@foo.com
+
+  10 passed (27.9s)
+```
 
 If a test fails, you can see a report with screenshots of where it stopped:
 
@@ -237,6 +273,17 @@ $ npx playwright show-report
 ```
 
 You can also run `npx playwright test --ui` to watch each test step by step in a browser window.
+
+You can also run the tests without starting the app yourself. Make sure EBICSA is not running in any terminal, then build it and run the tests:
+
+```
+$ npm run build
+$ npm run playwright
+```
+
+Playwright starts the app on its own with `npm run start`, runs the tests, and shuts the app down when they finish. This is the same way the tests run in continuous integration.
+
+The tests that save data (a new user each onboarding run, and a new schedule for john each Schedule Builder run) leave those rows in your local database. That's expected. Re-run `npm run seed` or reset your database if you want a clean slate.
 
 #### Continuous Integration
 
