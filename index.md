@@ -74,7 +74,7 @@ The chat assistant and the Schedule Builder both use this list.
 
 ![Profile page](images/profile.png)
 ![Completed courses checklist](images/profile-courses.png)
-![Importing a transcript](images/profile-transcript.png)
+![Sample PDF selected and ready to read in Import transcript PDF](images/profile-transcript.png)
 
 ### Step 5: Ask the chat assistant
 
@@ -88,7 +88,7 @@ Click the round chat button at the bottom right of any page. Ask questions in pl
 
 The chat is for signed-in students and allows up to 10 messages per minute. It can explain requirements, but it can't check which ones you have met. Confirm degree decisions with an ICS advisor and STAR.
 
-![Chat assistant, mini view](images/chatwidget.png)
+![Mini chat with the question “Can I take ICS 311?” ready to send](images/chatwidget.png)
 ![Chat assistant, expanded view](images/chatwidget2.png)
 
 ### Step 6: Browse courses
@@ -108,7 +108,7 @@ Open **Schedule Builder**. It uses your Profile: your degree pathway and complet
 4. Pick a schedule, give it a name (optional), and save it.
 
 ![Schedule builder](images/schedule.png)
-![Saving a schedule](images/schedule-saved.png)
+![Schedule name and Confirm Save button before saving](images/schedule-saved.png)
 
 ### Step 8: Pick sections yourself in the Manual Builder
 
@@ -131,8 +131,7 @@ From your Profile, click **Change password**.
 
 ### Delete your account
 
-<!-- Needs a "Delete account" link on the Profile page (Rod) before this is true -->
-From your Profile, click **Delete account**. Enter your password and click **Delete my account**. This permanently removes your profile, completed courses and saved schedules, and signs you out.
+From your Profile, click **Delete profile** under **Danger Zone**. Enter your password and click **Delete my account**. This permanently removes your profile, completed courses and saved schedules, and signs you out.
 
 ![Delete account page](images/delete-account.png)
 
