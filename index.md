@@ -150,6 +150,14 @@ We asked five members of the UH community who are not in ICS 314 to use the depl
 
 **Suggested:** page links in the header when signed out, a bigger expand button and a second page navigator on Course Search, and a privacy note, since data is sent to a third-party AI.
 
+### Cristobal Rogelio (Pseudonym)
+
+**Liked:** Easy to navigate, Clean UI, fairly simple to use
+
+**Found:** None
+
+**Suggested:** For the "SEC" on the same classes section, put one class but then having the sec area as a dropdown menu. The graduate thing is a little cluttered. Split it into semesters then the year of the grad.
+
 <!-- Copy this block for each tester -->
 ### Tester 2 name
 
