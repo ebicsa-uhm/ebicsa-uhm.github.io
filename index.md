@@ -121,7 +121,8 @@ Click **Manual Builder** (or **Edit in Manual Builder** on a generated schedule)
 Open **My Schedules** to see every schedule you've saved, filtered by semester. You can rename, bookmark, drag to reorder, or delete them. Use **Compare schedules** to pick two and see their calendars and courses side by side. After a semester ends, **Mark courses complete** adds a schedule's courses to your Profile.
 
 ![My Schedules page](images/my-schedules-page.png)
-![Comparing two schedules](images/my-schedules-compare.png)
+![Choose schedules to compare](images/my-schedules-compare-1.png)
+![Comparing two schedules](images/my-schedules-compare-2.png)
 
 ### Change your password
 
@@ -158,6 +159,24 @@ We asked five members of the UH community who are not in ICS 314 to use the depl
 
 **Suggested:** For the "SEC" on the same classes section, put one class but then having the sec area as a dropdown menu. The graduate thing is a little cluttered. Split it into semesters then the year of the grad.
 
+### Emperor Domogma
+
+**Liked:** Animations displayed on website is smooth. Website is clean and seems organized. I like the AI Assistant.
+
+**Found:** When a person is trying to sign in, and they forget their password. They would press "Forgot Password?" However, when pressing it, it will go to a text displaying "Page Not Found"
+
+**Suggested:** When an error does occur like a "Page Not Found" error. Add an error code.
+
+### Marquis Fonoimoana
+
+**Liked:** It was very well done and easy to navigate. All links work, and the schedule and graduation requirements update when I change my major or projected graduation date in my profile. 
+
+**Found:** 
+- Able to add unlimited preferred courses. In the schedule builder, when I select course preferences, I can add an unlimited number of courses despite only being able to take 20 credits at a time. 
+- Additionally, ICS 351 did not show me which prerequisites I needed, despite it showing on the "recommended" tab in the course preferences drop-down. Some showed the required prerequisites, and some did not. 
+
+**Suggested:** On the course search page, instead of an arrow on the left side of each box, make the whole box clickable so it's easier to access the descriptions. 
+
 <!-- Copy this block for each tester -->
 ### Tester 2 name
 
@@ -170,7 +189,9 @@ We asked five members of the UH community who are not in ICS 314 to use the depl
 ### What we changed
 
 - The chat assistant now knows its section data is for Spring 2027, and it explains gen-ed requirements.
-- (add each fix here as it ships)
+- Made a cap for classes to be preferred so it doesn't go over the limit of 20 credits. 
+- Remodeled the error messages when an error happened and a schedule wasn't generated. Now, it shows why the schedule wasn't generated, such as time conflicts to make it specific for the user. 
+- Now shows prerequisites from Schedule Builder error messages, as listed from the Course Browser page.
 
 ## Developer Guide
 
