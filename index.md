@@ -178,13 +178,15 @@ We asked five members of the UH community who are not in ICS 314 to use the depl
 **Suggested:** On the course search page, instead of an arrow on the left side of each box, make the whole box clickable so it's easier to access the descriptions. 
 
 <!-- Copy this block for each tester -->
-### Tester 2 name
+### Bianca 
 
-**Liked:** ...
+**Liked**: There are lots of category options, which makes it easy to narrow down the kind of class I'm looking for.
 
-**Found:** ...
+**Found**: The class status dropdown has an "Unknown" option, but nothing came up when I picked it, so it felt useless and confusing. I didn't notice any bugs.
 
-**Suggested:** ...
+**Suggested**: Add photos or some other visual touch to the headings on the pages the EBISCA homepage links to. Right now they look bland and all one color, which doesn't make me excited to look at classes.
+
+
 
 ### What we changed
 
